@@ -1,0 +1,1 @@
+{"depot": {"items": [{"type": "DepotFile", "path": "bin/game.exe", "chunks": [{"md5": "0123", "compressedMd5": "abcd", "size": 10, "compressedSize": 8}], "md5": "0123"}], "smallFilesContainer": {"chunks": []}}}

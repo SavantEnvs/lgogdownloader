@@ -1,0 +1,11 @@
+project: savantenvs/lgogdownloader
+target: fuzz_zip_cd
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_zip_cd/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_zip_cd
+    libfuzzer: true
+    timeout: 5

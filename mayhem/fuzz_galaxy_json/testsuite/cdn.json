@@ -1,0 +1,1 @@
+{"urls": [{"endpoint_name": "fastly", "url_format": "{base_url}/token={token}{path}", "parameters": {"base_url": "https://gog-cdn-fastly.gog.com", "path": "/content/x", "token": "t"}, "priority": 10}, {"endpoint_name": "akamai_edgecast_proxy", "url_format": "{base_url}{path}", "parameters": {"base_url": "https://x", "path": "/y"}, "priority": 5}]}

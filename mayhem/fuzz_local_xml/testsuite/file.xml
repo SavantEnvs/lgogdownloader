@@ -1,0 +1,4 @@
+<file name="setup.exe" available="1" notavailablemsg="" md5="8d8d4a2b3f4f1e5b8d9b0b7c1e2a3f40" chunks="2" timestamp="2026-01-01 00:00:00" total_size="20971520">
+<chunk id="0" from="0" to="10485759" method="md5">aaaa</chunk>
+<chunk id="1" from="10485760" to="20971519" method="md5">bbbb</chunk>
+</file>

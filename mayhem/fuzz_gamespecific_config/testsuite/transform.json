@@ -1,0 +1,1 @@
+{"^the_witcher_(.*)$": {"regex": "^the_witcher_(.*)$", "replacement": "witcher_\\1"}, "x": {"regex": "(\\w+)_game_of", "replacement": "\\1"}}

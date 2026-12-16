@@ -1,0 +1,5 @@
+extras/manual_game.pdf
+# blacklist
+Rp ^extras/.*\.pdf$
+Rp setup_.*_(\d+)\.bin
+R [a-z]+/patch

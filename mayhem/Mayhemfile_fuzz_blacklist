@@ -1,0 +1,11 @@
+project: savantenvs/lgogdownloader
+target: fuzz_blacklist
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_blacklist/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_blacklist
+    libfuzzer: true
+    timeout: 5
